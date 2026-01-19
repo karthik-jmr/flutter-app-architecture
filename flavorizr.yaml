@@ -1,0 +1,39 @@
+app:
+  android:
+    flavorDimensions: "flavor-type"
+
+flavors:
+  dev:
+    app:
+      name: "App Dev"
+
+    android:
+      applicationId: "com.example.app_architecture.dev"
+    ios:
+      bundleId: "com.example.app_architecture.dev"
+    macos:
+      bundleId: "com.example.app_architecture.dev"
+
+  staging:
+    app:
+      name: "App Staging"
+
+    android:
+      applicationId: "com.example.app_architecture.staging"
+    ios:
+      bundleId: "com.example.app_architecture.staging"
+    macos:
+      bundleId: "com.example.app_architecture.staging"
+  
+  production:
+    app:
+      name: "App"
+
+    android:
+      applicationId: "com.example.app_architecture"
+    ios:
+      bundleId: "com.example.app_architecture"
+    macos:
+      bundleId: "com.example.app_architecture"
+
+ide: vscode
